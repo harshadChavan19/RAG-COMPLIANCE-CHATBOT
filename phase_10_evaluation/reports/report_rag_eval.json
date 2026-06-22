@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-06-22T11:16:03.363431+00:00",
+  "summary": {
+    "total_cases": 3,
+    "average_latency_seconds": 3.349,
+    "average_faithfulness": 1.0,
+    "average_citation_accuracy": 1.0
+  },
+  "results": [
+    {
+      "case_idx": 1,
+      "query": "What are the rules regarding ESG disclosures for suppliers?",
+      "blocked": false,
+      "latency_seconds": 10.009,
+      "faithfulness": 1.0,
+      "citation_accuracy": 1.0
+    },
+    {
+      "case_idx": 2,
+      "query": "What international sanctions currently affect trade with prohibited regions?",
+      "blocked": false,
+      "latency_seconds": 0.017,
+      "faithfulness": 1.0,
+      "citation_accuracy": 1.0
+    },
+    {
+      "case_idx": 3,
+      "query": "How is customer personal data protected under GDPR?",
+      "blocked": false,
+      "latency_seconds": 0.021,
+      "faithfulness": 1.0,
+      "citation_accuracy": 1.0
+    }
+  ]
+}

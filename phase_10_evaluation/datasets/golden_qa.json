@@ -1,0 +1,23 @@
+[
+  {
+    "query": "What are the rules regarding ESG disclosures for suppliers?",
+    "tenant_id": "demo_supply_co",
+    "compliance_domains": ["esg"],
+    "jurisdiction": "EU",
+    "expected_keywords": ["esg", "disclosures", "supplier", "reporting"]
+  },
+  {
+    "query": "What international sanctions currently affect trade with prohibited regions?",
+    "tenant_id": "demo_supply_co",
+    "compliance_domains": ["sanctions"],
+    "jurisdiction": "US",
+    "expected_keywords": ["sanctions", "prohibited", "trade", "embargo"]
+  },
+  {
+    "query": "How is customer personal data protected under GDPR?",
+    "tenant_id": "demo_supply_co",
+    "compliance_domains": ["privacy"],
+    "jurisdiction": "EU",
+    "expected_keywords": ["gdpr", "personal data", "protected", "privacy"]
+  }
+]

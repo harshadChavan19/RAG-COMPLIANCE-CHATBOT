@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IndexManifest",
+  "description": "Phase 3 output contract — links vector IDs back to chunk and processing run",
+  "type": "object",
+  "required": ["run_id", "tenant_id", "processing_run_id", "created_at", "collection_name", "embedding_provider", "embedding_model", "entries"],
+  "properties": {
+    "run_id": { "type": "string" },
+    "tenant_id": { "type": "string" },
+    "processing_run_id": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "collection_name": { "type": "string" },
+    "embedding_provider": { "type": "string", "enum": ["local", "gemini"] },
+    "embedding_model": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chunk_id", "vector_id", "document_id"],
+        "properties": {
+          "chunk_id": { "type": "string" },
+          "vector_id": { "type": "string" },
+          "document_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

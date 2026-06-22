@@ -1,0 +1,41 @@
+"""Shared domain schemas — imported by every phase for consistent contracts."""
+
+from phase_0_foundation.schemas.models import (
+    AuditEvent,
+    AuditLog,
+    ChatRequest,
+    ChatResponse,
+    ChunkRecord,
+    Citation,
+    ComplianceDomain,
+    DocumentRecord,
+    GenerationResult,
+    GuardrailDecision,
+    GuardrailFlag,
+    IndexManifest,
+    IndexManifestEntry,
+    IngestionManifest,
+    IngestionManifestEntry,
+    ProcessingManifest,
+    RetrievalResult,
+)
+
+__all__ = [
+    "AuditEvent",
+    "AuditLog",
+    "ChatRequest",
+    "ChatResponse",
+    "ChunkRecord",
+    "Citation",
+    "ComplianceDomain",
+    "DocumentRecord",
+    "GenerationResult",
+    "GuardrailDecision",
+    "GuardrailFlag",
+    "IndexManifest",
+    "IndexManifestEntry",
+    "IngestionManifest",
+    "IngestionManifestEntry",
+    "ProcessingManifest",
+    "RetrievalResult",
+]

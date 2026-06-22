@@ -1,0 +1,19 @@
+tenant_id: demo_supply_co
+display_name: Demo Supply Co
+jurisdictions:
+  - US
+  - EU
+  - UK
+compliance_domains:
+  - trade
+  - esg
+  - privacy
+  - sanctions
+  - supplier_governance
+document_sources:
+  - data/source_docs/demo_supply_co/policies
+  - data/source_docs/demo_supply_co/regulations
+default_disclaimer: >
+  This assistant summarizes information from Demo Supply Co's compliance documents.
+  It is not legal advice. Verify critical decisions with your compliance officer.
+enabled: true
