@@ -28,17 +28,23 @@ def generate_demo_data() -> None:
 
     # 1. ESG Carbon Policy (TXT, Active)
     esg_policy_content = """---
-title: ESG Carbon Reduction Policy
+title: ESG Carbon Reduction Policy & Environmental Compliance Framework
 document_type: policy
 compliance_domain: esg
 jurisdiction: EU
 effective_date: 2025-01-01
 expiry_date: 2030-12-31
 ---
-This policy defines the environmental standards for all operations of Demo Supply Co and its partners.
-All Tier-1 suppliers must perform a carbon emission audit annually and submit it to Demo Supply Co.
-The carbon footprint targets net-zero carbon dioxide equivalent emissions by 2040.
-Non-compliant suppliers will be placed on a remediation plan or suspended.
+1. PURPOSE & SCOPE
+This policy establishes the mandatory environmental standards and carbon reduction benchmarks for all operations of Demo Supply Co and its global supply chain partners. It is aligned with the Greenhouse Gas (GHG) Protocol, ISO 14064 standards, and the EU Corporate Sustainability Due Diligence Directive (CSDDD).
+
+2. KEY EMISSION BENCHMARKS
+All Tier-1 suppliers must conduct a comprehensive Scope 1, Scope 2, and Scope 3 greenhouse gas emissions audit annually. Audits must be verified by an accredited third-party auditor under ISO 14065 and submitted to the Demo Supply Co Sustainability Committee by April 30 of each calendar year.
+- Intermediate Milestone: All supply chain partners must achieve a minimum 45% reduction in absolute carbon dioxide equivalent (CO2e) emissions by 2030 (relative to a 2020 baseline).
+- Net-Zero Target: Zero-emission operations must achieve net-zero carbon dioxide equivalent emissions across all Scope 1, 2, and 3 activities by 2040.
+
+3. REMEDIATION & NON-COMPLIANCE CONTEXT
+Non-compliant partners will be subject to a formal 90-day Sustainability Improvement Plan (SIP). Failure to meet SIP milestones or report annual audits will result in immediate suspension of supplier status and contract termination.
 """
     esg_policy_path = policies_dir / "esg_carbon_policy.txt"
     esg_policy_path.write_text(esg_policy_content, encoding="utf-8")
@@ -46,17 +52,23 @@ Non-compliant suppliers will be placed on a remediation plan or suspended.
 
     # 2. US Sanctions Waiver for Supplier X (TXT, Expired)
     sanctions_waiver_content = """---
-title: US Sanctions Waiver for Supplier X
+title: US Export Control License & Sanctions Waiver for Supplier X
 document_type: waiver
 compliance_domain: sanctions
 jurisdiction: US
 effective_date: 2025-06-01
 expiry_date: 2026-05-15
 ---
-The United States Department of Commerce Bureau of Industry and Security hereby grants Demo Supply Co a temporary waiver to trade with Supplier X (based in Singapore) for specific dual-use lithium-ion batteries.
-Waiver reference number: US-BIS-2025-998A.
-This waiver is effective from June 1, 2025 until May 15, 2026.
-Any transactions after the expiry date of May 15, 2026 without renewal will constitute a violation of US trade restrictions.
+1. REGULATORY AUTHORITY
+Pursuant to the Export Administration Regulations (EAR), 15 C.F.R. Parts 730-774, and the International Emergency Economic Powers Act (IEEPA), 50 U.S.C. §§ 1701-1706, the United States Department of Commerce Bureau of Industry and Security (BIS) hereby grants Demo Supply Co a temporary, non-transferable waiver and export license.
+
+2. LICENSED TRANSACTION DETAILS
+This waiver authorizes Demo Supply Co to engage in trade transactions with Supplier X (Entity List reference ID: BIS-EL-SGP-2025; located at 88 Marina Boulevard, Singapore) strictly for the acquisition of dual-use lithium-ion batteries classified under ECCN 3A001.e.1.a.
+- Authorized Transaction Volume: Cumulative trade volume under this license must not exceed $500,000 USD.
+- Waiver Reference Number: US-BIS-2025-998A.
+
+3. VALIDITY & REGULATORY COMPLIANCE LIMITS
+This waiver is effective from June 1, 2025, and remains valid until May 15, 2026. Any transactions, shipments, or payments executed after the expiry date of May 15, 2026, without a formal license renewal will constitute a willful violation of US trade restrictions and are subject to civil penalties under 15 C.F.R. § 764.3 and criminal prosecution.
 """
     sanctions_waiver_path = regulations_dir / "us_sanctions_waiver_supplier_x.txt"
     sanctions_waiver_path.write_text(sanctions_waiver_content, encoding="utf-8")
@@ -121,6 +133,77 @@ Authorized By: Chief Operations Officer, Demo Supply Co.
     doc2.save(str(invoice_pdf_path))
     doc2.close()
     print(f"Created PDF: {invoice_pdf_path.relative_to(settings.repo_root)}")
+
+    # 7. GDPR Privacy Policy (TXT, Active)
+    gdpr_policy_content = """---
+title: EU GDPR General Data Protection & Privacy Policy
+document_type: policy
+compliance_domain: privacy
+jurisdiction: EU
+effective_date: 2025-01-01
+expiry_date: 2030-12-31
+---
+1. MANDATORY REGULATORY FRAMEWORK
+This policy implements GDPR (Regulation (EU) 2016/679) Article 5 principles for personal data processed by Demo Supply Co. All partners, processors, and suppliers handling data on behalf of EU residents must enforce technical and organizational security measures under GDPR Article 32.
+
+2. PII RETENTION AND SECURITY BENCHMARKS
+Personally Identifiable Information (PII) — including supplier names, phone numbers, email addresses, and bank accounts — must be stored in encrypted repositories using AES-256 and TLS 1.3 standards.
+- Data Retention Limit: Personally Identifiable Information (PII) must not be retained for longer than 5 years post-contract termination. All data must be securely purged using NIST SP 800-88 sanitization standards.
+
+3. DATA BREACH NOTIFICATIONS
+Under GDPR Article 33, suppliers must notify the Demo Supply Co Data Protection Officer (dpo@demosupply.com) within 72 hours of discovering any unauthorized access, leak, or data breach. Failure to notify constitutes a material breach of contract and is subject to GDPR regulatory fines up to €20M or 4% of global turnover.
+"""
+    gdpr_policy_path = policies_dir / "eu_privacy_gdpr_policy.txt"
+    gdpr_policy_path.write_text(gdpr_policy_content, encoding="utf-8")
+    print(f"Created TXT: {gdpr_policy_path.relative_to(settings.repo_root)}")
+
+    # 8. Anti-Bribery Policy (TXT, Active)
+    bribery_policy_content = """---
+title: Global Anti-Bribery, Corruption & Supplier Ethics Policy
+document_type: policy
+compliance_domain: general
+jurisdiction: Global
+effective_date: 2024-01-01
+expiry_date: None
+---
+1. PURPOSE & ETHICAL CHARTER
+Demo Supply Co maintains zero tolerance for bribery, extortion, kickbacks, or corrupt business actions. This policy is aligned with the US Foreign Corrupt Practices Act (FCPA), 15 U.S.C. §§ 78dd-1, et seq., and the UK Bribery Act 2010.
+
+2. SUPPLIER GIFT AND HOSPITALITY STANDARDS
+Suppliers and supply chain partners are strictly prohibited from offering, promising, or giving cash, gifts, or entertainment values exceeding $50.00 USD (or local equivalent) to any employee of Demo Supply Co.
+- Exceptions: Any corporate hospitality or promotional gifts valued under $50.00 USD must be reported and logged in the Demo Supply Co Supplier Gift Registry.
+- Whistleblower Reporting: Ethical violations must be reported immediately via the secure compliance portal (compliance@demosupply.com).
+
+3. COMPLIANCE AUDITS & PENALTIES
+Demo Supply Co reserves the right to conduct unannounced audits of supplier records. Any violation of FCPA or this policy will result in the immediate termination of the supplier agreement, suspension of payments, and reporting to legal authorities.
+"""
+    bribery_policy_path = policies_dir / "global_anti_bribery_policy.txt"
+    bribery_policy_path.write_text(bribery_policy_content, encoding="utf-8")
+    print(f"Created TXT: {bribery_policy_path.relative_to(settings.repo_root)}")
+
+    # 9. UK Modern Slavery Act (TXT, Active)
+    slavery_content = """---
+title: UK Modern Slavery Act Supplier Compliance Declaration
+document_type: regulation
+compliance_domain: general
+jurisdiction: UK
+effective_date: 2024-06-01
+expiry_date: None
+---
+1. MANDATORY STATEMENT OF COMPLIANCE
+This statement is published pursuant to Section 54 of the UK Modern Slavery Act 2015. It defines the supply chain due diligence required to eliminate modern slavery, debt bondage, child labor, and human trafficking.
+
+2. SUPPLIER AUDITING & OBLIGATIONS
+All global partners and Tier-1 suppliers must audit their facilities annually. Suppliers must submit a signed Supplier Compliance Declaration confirming that no forced labor is utilized.
+- Annual Deadline: Compliance declarations must be signed and submitted by June 30 of each calendar year.
+- Audit Performance: Suppliers must allow independent labor audits by Demo Supply Co designated compliance inspectors.
+
+3. ZERO-TOLERANCE COMPLIANCE ACTIONS
+If forced labor is detected, the supplier agreement will be suspended immediately. Demo Supply Co will work with law enforcement to support local labor organizations and protect vulnerable individuals.
+"""
+    slavery_path = regulations_dir / "uk_modern_slavery_act.txt"
+    slavery_path.write_text(slavery_content, encoding="utf-8")
+    print(f"Created TXT: {slavery_path.relative_to(settings.repo_root)}")
 
     print("Demo data generation complete!")
 

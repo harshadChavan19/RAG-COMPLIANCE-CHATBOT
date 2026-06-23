@@ -51,7 +51,7 @@ def test_build_compliance_prompt() -> None:
     ]
     sys_prompt, user_prompt = build_compliance_prompt("What is required?", chunks)
     
-    assert "strict Compliance RAG Assistant" in sys_prompt
+    assert "Compliance RAG Assistant" in sys_prompt
     assert "Index: 1" in user_prompt
     assert "Chunk ID: chunk_101" in user_prompt
     assert "Jurisdiction: US" in user_prompt
